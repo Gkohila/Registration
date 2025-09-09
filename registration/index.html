@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form id="regForm" onsubmit="return validateForm()">
+      
+      <div class="input-group">
+        <label for="name">Full Name</label>
+        <input class="inputbg" type="text" id="name" placeholder="Enter your name" required>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input  class="inputbg" type="email" id="email" placeholder="Enter your email" required>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="phone">Mobile Number</label>
+        <input class="inputbg" type="text" id="phone" placeholder="Enter 10-digit number" required>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input class="inputbg" type="password" id="password" placeholder="Enter password" required>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="cpassword">Confirm Password</label>
+        <input class="inputbg" type="password" id="cpassword" placeholder="Confirm password" required>
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
